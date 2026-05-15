@@ -31,6 +31,16 @@ Spotify finding songs with similar "vibes"
 Other Question related to the semantic search:
 1) What are other searching techniques.
 2) How does semantic search work?
+How Does Semantic Search Work?
+Semantic search engines employ various techniques from natural language processing (NLP), knowledge representation, and machine learning to understand the semantics of search queries and web content.
+1. Query Analysis
+The search engine analyzes the user's query to identify keywords, phrases, and entities. It also attempts to interpret the user's search intent by analyzing the relationships between these elements.
+2. Knowledge Graph Integration
+Semantic search engines often leverage knowledge graphs — vast databases containing information about entities and their relationships. This helps the engine understand the context of the search query.
+3. Content Analysis
+Similar to query analysis, the engine examines web page content to determine relevance. This goes beyond keyword matching and considers the overall topic, sentiment, and entities mentioned within the content.
+4. Result Retrieval
+Based on query and content analysis, the search engine ranks and returns web pages according to their relevance and semantic similarity to the search query.
 3) Why is semantic search important?
 4) Search type comparisions?
 5) Examples of semantic search?
