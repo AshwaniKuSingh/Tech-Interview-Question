@@ -27,3 +27,11 @@ Google Search (understands what you mean, not just what you typed)
 ChatGPT's memory/context retrieval
 Azure AI Search (which you're likely setting up in your MS Learn lab!)
 Spotify finding songs with similar "vibes"
+
+Other Question related to the semantic search:
+1) What are other searching techniques.
+2) How does semantic search work?
+3) Why is semantic search important?
+4) Search type comparisions?
+5) Examples of semantic search?
+6) Applications of semantic search?
