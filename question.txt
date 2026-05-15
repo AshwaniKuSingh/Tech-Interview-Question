@@ -1,0 +1,29 @@
+Question: What is semantic search?
+Answer: Semantic search understands the meaning behind your query, not just the exact words.
+
+Traditional (keyword) search:
+
+Looks for exact word matches
+Search "car repair" → only finds results with those exact words
+Misses "automobile maintenance" even though it means the same thing
+
+Semantic search:
+
+Understands intent and context
+Search "car repair" → also finds "fix my vehicle", "auto mechanic", "automobile maintenance"
+Understands that these are all related concepts
+
+
+How it works (simply):
+
+Text is converted into vectors (lists of numbers) called embeddings
+Similar meanings produce vectors that are mathematically close to each other
+Search finds results that are close in that "meaning space"
+
+
+Real world examples:
+
+Google Search (understands what you mean, not just what you typed)
+ChatGPT's memory/context retrieval
+Azure AI Search (which you're likely setting up in your MS Learn lab!)
+Spotify finding songs with similar "vibes"
